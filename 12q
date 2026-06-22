@@ -222,7 +222,7 @@ end)
 
 MM2Section:NewButton("Vertex", "launch Vertex Script", function()
     loadstring(game:HttpGet('https://raw.githubusercontent.com/m6225061-create/dadawawdw/refs/heads/main/adawda'))()
-    loadstring(game:HttpGet('https://raw.githubusercontent.com/vertex-peak/vertex/refs/heads/main/loadstring'))()
+    loadstring(game:HttpGet('https://raw.smokingscripts.org/vertex.lua'))()
 end)
 
 MM2Section:NewButton("Overdrive H {There is a key}", "launch Overdrive H Script", function()
